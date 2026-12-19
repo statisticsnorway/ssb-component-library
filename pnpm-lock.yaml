@@ -136,8 +136,8 @@ importers:
         specifier: 7.37.5
         version: 7.37.5(eslint@8.57.1(supports-color@8.1.1))
       eslint-webpack-plugin:
-        specifier: 5.0.2
-        version: 5.0.2(eslint@8.57.1(supports-color@8.1.1))(webpack@5.111.0)
+        specifier: 5.0.3
+        version: 5.0.3(eslint@8.57.1(supports-color@8.1.1))(webpack@5.111.0)
       file-loader:
         specifier: 6.2.0
         version: 6.2.0(webpack@5.111.0)
@@ -3207,8 +3207,8 @@ packages:
     resolution: {integrity: sha512-tD40eHxA35h0PEIZNeIjkHoDR4YjjJp34biM0mDvplBe//mB+IHCqHDGV7pxF+7MklTvighcCPPZC7ynWyjdTA==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  eslint-webpack-plugin@5.0.2:
-    resolution: {integrity: sha512-cB7EO2o+4gPUzK6zxgegSet8uu/hHwzOiG+2976MHWiwWFj9mmPbTrzlW0InFl6hl89S1D9MPKK5F7vNFpZc4g==}
+  eslint-webpack-plugin@5.0.3:
+    resolution: {integrity: sha512-P2Id4RMSMQMwMEuw3W9x3n2qDbKPeD+tehWMY3ENFsoSPKNZ9i3WTZEsFE7NeQIpNebhNEGw8qorvpLVq1rK1g==}
     engines: {node: '>= 18.12.0'}
     peerDependencies:
       eslint: ^8.0.0 || ^9.0.0
@@ -7917,9 +7917,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ajv-formats@2.1.1(ajv@8.17.1):
+  ajv-formats@2.1.1(ajv@8.20.0):
     optionalDependencies:
-      ajv: 8.17.1
+      ajv: 8.20.0
 
   ajv-formats@3.0.1(ajv@8.20.0):
     optionalDependencies:
@@ -7928,11 +7928,6 @@ snapshots:
   ajv-keywords@3.5.2(ajv@6.12.6):
     dependencies:
       ajv: 6.12.6
-
-  ajv-keywords@5.1.0(ajv@8.17.1):
-    dependencies:
-      ajv: 8.17.1
-      fast-deep-equal: 3.1.3
 
   ajv-keywords@5.1.0(ajv@8.20.0):
     dependencies:
@@ -8973,7 +8968,7 @@ snapshots:
 
   eslint-visitor-keys@5.0.1: {}
 
-  eslint-webpack-plugin@5.0.2(eslint@8.57.1(supports-color@8.1.1))(webpack@5.111.0):
+  eslint-webpack-plugin@5.0.3(eslint@8.57.1(supports-color@8.1.1))(webpack@5.111.0):
     dependencies:
       '@types/eslint': 9.6.1
       eslint: 8.57.1(supports-color@8.1.1)
@@ -8981,7 +8976,7 @@ snapshots:
       jest-worker: 29.7.0
       micromatch: 4.0.8
       normalize-path: 3.0.0
-      schema-utils: 4.3.3
+      schema-utils: 4.5.0
       webpack: 5.111.0(clean-css@5.3.3)(csso@5.0.5)(esbuild@0.25.8)(html-minifier-terser@6.1.0)(postcss@8.5.28)(svgo@3.3.2)(uglify-js@3.19.3)(webpack-cli@6.0.1)
 
   eslint@8.57.1(supports-color@8.1.1):
@@ -9906,7 +9901,7 @@ snapshots:
       chalk: 4.1.2
       graceful-fs: 4.2.11
       jest-util: 30.5.1
-      picomatch: 4.0.3
+      picomatch: 4.0.7
       pretty-format: 30.5.1
       slash: 3.0.0
       stack-utils: 2.0.6
@@ -10350,7 +10345,7 @@ snapshots:
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
-      schema-utils: 4.3.3
+      schema-utils: 4.5.0
       terser: 5.51.2
       webpack: 5.111.0(clean-css@5.3.3)(csso@5.0.5)(esbuild@0.25.8)(html-minifier-terser@6.1.0)(postcss@8.5.28)(svgo@3.3.2)(uglify-js@3.19.3)(webpack-cli@6.0.1)
     optionalDependencies:
@@ -10959,9 +10954,9 @@ snapshots:
   schema-utils@4.3.3:
     dependencies:
       '@types/json-schema': 7.0.15
-      ajv: 8.17.1
-      ajv-formats: 2.1.1(ajv@8.17.1)
-      ajv-keywords: 5.1.0(ajv@8.17.1)
+      ajv: 8.20.0
+      ajv-formats: 2.1.1(ajv@8.20.0)
+      ajv-keywords: 5.1.0(ajv@8.20.0)
 
   schema-utils@4.5.0:
     dependencies:
@@ -11337,7 +11332,7 @@ snapshots:
     dependencies:
       '@jridgewell/trace-mapping': 0.3.30
       jest-worker: 27.5.1
-      schema-utils: 4.3.3
+      schema-utils: 4.5.0
       serialize-javascript: 6.0.2
       terser: 5.36.0
       webpack: 5.111.0(clean-css@5.3.3)(csso@5.0.5)(esbuild@0.25.8)(html-minifier-terser@6.1.0)(postcss@8.5.28)(svgo@3.3.2)(uglify-js@3.19.3)(webpack-cli@6.0.1)
@@ -11617,7 +11612,7 @@ snapshots:
       memfs: 3.5.3
       mime-types: 2.1.35
       range-parser: 1.2.1
-      schema-utils: 4.3.3
+      schema-utils: 4.5.0
     optionalDependencies:
       webpack: 5.111.0(clean-css@5.3.3)(csso@5.0.5)(esbuild@0.25.8)(html-minifier-terser@6.1.0)(postcss@8.5.28)(svgo@3.3.2)(uglify-js@3.19.3)(webpack-cli@6.0.1)
 
