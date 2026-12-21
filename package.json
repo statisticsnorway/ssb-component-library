@@ -82,7 +82,7 @@
     "eslint-plugin-jsx-a11y": "6.10.2",
     "eslint-plugin-prettier": "5.5.7",
     "eslint-plugin-react": "7.37.5",
-    "eslint-webpack-plugin": "5.0.2",
+    "eslint-webpack-plugin": "5.0.3",
     "file-loader": "6.2.0",
     "husky": "9.1.7",
     "jest": "30.5.2",
@@ -94,12 +94,12 @@
     "prop-types": "15.8.1",
     "react": "18.3.1",
     "react-dom": "18.3.1",
-    "rollup": "4.63.3",
+    "rollup": "4.71.1",
     "rollup-plugin-scss": "4.0.1",
-    "sass-loader": "16.0.5",
+    "sass-loader": "16.0.8",
     "storybook": "9.1.21",
     "style-loader": "4.0.0",
-    "stylelint": "16.26.0",
+    "stylelint": "16.26.1",
     "stylelint-config-standard-scss": "16.0.0",
     "ts-jest": "29.4.15",
     "typescript": "5.9.3",
@@ -110,7 +110,7 @@
   "dependencies": {
     "prismjs": "1.30.0",
     "react-feather": "2.0.10",
-    "sass": "1.104.1"
+    "sass": "1.109.0"
   },
   "directories": {
     "lib": "lib"
