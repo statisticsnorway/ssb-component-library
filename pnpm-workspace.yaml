@@ -1,5 +1,6 @@
 overrides: 
     brace-expansion: 2.1.4
+    cross-spawn: 7.1.2
 minimumReleaseAge: 4320 # 3 days
 allowBuilds:
   '@parcel/watcher': false
