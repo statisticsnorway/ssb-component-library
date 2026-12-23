@@ -1065,7 +1065,8 @@ a {
   border: 1px solid #00824d;
   border-radius: 8px;
   background-color: #fff;
-  display: grid;
+  display: flex;
+  flex-direction: column;
   width: 100%;
 }
 .ssb-expansion-box:has(.header:hover) {
