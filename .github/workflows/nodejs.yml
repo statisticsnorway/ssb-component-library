@@ -3,23 +3,21 @@ name: Node CI
 on: [push]
 
 permissions:
-  id-token: write  # Required for OIDC
-  contents: write
+  contents: read
 
 jobs:
   build:
-    runs-on: 'ubuntu-latest'
+    runs-on: ubuntu-latest
 
     strategy:
       matrix:
-        node-version: [24.x]
+        node-version: [22.x, 24.x]
 
     steps:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         with:
           version: 12
-          runtime: node@${{ matrix.node }}
       - name: Use Node.js ${{ matrix.node-version }}
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
@@ -44,21 +42,32 @@ jobs:
     if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
     environment: production
+    permissions:
+      id-token: write  # Required for OIDC
+      contents: write
+
     steps:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         with:
           version: 12
-          runtime: node@${{ matrix.node }}
-      - run: pnpm install --frozen-lockfile --ignore-scripts
-      - run: pnpm build:prod
-      - run: pnpm test
-      - uses: JS-DevTools/npm-publish@adb65b3e0d15329b47ad3b279d8b5afd05ef77ad # v4.1.6
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile --ignore-scripts
+      - name: Build package
+        run: pnpm build:prod
+      - name: Run tests
+        run: pnpm test
+      - name: Publish to npm
+        uses: JS-DevTools/npm-publish@adb65b3e0d15329b47ad3b279d8b5afd05ef77ad # v4.1.6
         id: publishNpm
         with:
           dry-run: false
-      - if: ${{ steps.publishNpm.outputs.type }}
+      - name: Create GitHub release
+        if: ${{ steps.publishNpm.outputs.type }}
         run: gh release create ${{ steps.publishNpm.outputs.version }} --generate-notes
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
