@@ -8,3 +8,4 @@ lib
 coverage
 *.iml
 .dccache
+.storybook/storybook.lock
